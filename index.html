@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CHE352 Lab Report Teaching Module</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="reading-area">
+      <header class="topbar">
+        <p class="eyebrow">CHE 352 · Technical Communication</p>
+        <h1>Lab Report Teaching Module</h1>
+      </header>
+
+      <main class="app-shell">
+        <aside class="control-panel" id="controlPanel" aria-label="Module controls">
+          <section class="control-group">
+            <h2>Report</h2>
+            <div class="segmented" role="group" aria-label="Report type">
+              <button data-set="primary" data-control="type" data-value="full" class="active" aria-pressed="true">Full Technical Report</button>
+              <button data-set="primary" data-control="type" data-value="memo" aria-pressed="false">Technical Memo</button>
+            </div>
+          </section>
+
+          <section class="control-group">
+            <h2>Quality</h2>
+            <div class="segmented compact" role="group" aria-label="Quality level">
+              <button data-set="primary" data-control="quality" data-value="strong" class="active" aria-pressed="true">Strong</button>
+              <button data-set="primary" data-control="quality" data-value="ok" aria-pressed="false">OK</button>
+              <button data-set="primary" data-control="quality" data-value="poor" aria-pressed="false">Poor</button>
+            </div>
+          </section>
+
+          <section class="control-group">
+            <label class="toggle-row">
+              <input type="checkbox" id="compareToggle" aria-controls="compareControls secondaryPanel">
+              <span>Compare two reports</span>
+            </label>
+            <div class="compare-controls" id="compareControls" hidden>
+              <label>
+                Comparison report
+                <select id="secondaryType">
+                  <option value="full">Full Technical Report</option>
+                  <option value="memo" selected>Technical Memo</option>
+                </select>
+              </label>
+              <label>
+                Comparison quality
+                <select id="secondaryQuality">
+                  <option value="strong" selected>Strong</option>
+                  <option value="ok">OK</option>
+                  <option value="poor">Poor</option>
+                </select>
+              </label>
+            </div>
+          </section>
+
+          <section class="control-group">
+            <h2>Sections</h2>
+            <nav id="sectionNav" class="section-nav" aria-label="Report sections"></nav>
+          </section>
+
+          <details class="control-group workshop">
+            <summary>Workshop prompts</summary>
+            <ul id="promptList" class="prompt-list"></ul>
+          </details>
+        </aside>
+
+        <section class="report-stage" aria-label="Report examples">
+          <article class="report-panel primary-panel" id="primaryPanel" aria-labelledby="primary-title" tabindex="0"></article>
+          <article class="report-panel secondary-panel" id="secondaryPanel" aria-labelledby="secondary-title" tabindex="0" hidden></article>
+        </section>
+      </main>
+    </div>
+
+    <aside class="feedback-bar" aria-label="Passage feedback" tabindex="0">
+      <div class="feedback-inner">
+        <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-controls="controlPanel" aria-expanded="true">Hide sidebar</button>
+        <p class="match-status" id="matchStatus" role="status">Select underlined text or a figure caption.</p>
+        <div class="feedback-notes" id="passageFeedback" hidden>
+          <section id="genreFeedback" aria-labelledby="genreLabel" hidden>
+            <h2 id="genreLabel">Genre difference</h2>
+            <p id="genreText"></p>
+          </section>
+          <section aria-labelledby="rubricLabel">
+            <h2 id="rubricLabel">Rubric note</h2>
+            <p id="rubricText"></p>
+          </section>
+        </div>
+      </div>
+    </aside>
+
+    <script src="data/reports.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

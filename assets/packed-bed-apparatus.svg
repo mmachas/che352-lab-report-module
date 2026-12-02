@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" role="img" aria-labelledby="title desc">
+  <title id="title">Labelled horizontal packed-bed apparatus</title>
+  <desc id="desc">Bench-scale packed-bed column with feed reservoir, pump, rotameter, tracer injection port, pressure taps, differential pressure gauge, conductivity cell, and waste beaker.</desc>
+  <defs>
+    <linearGradient id="steel" x1="0" x2="1">
+      <stop offset="0" stop-color="#ccd5df"/>
+      <stop offset="0.48" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#9aa9b8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="1">
+      <stop offset="0" stop-color="#eaf8ff" stop-opacity="0.86"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#b9d6e6" stop-opacity="0.76"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#bfe8ef" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#6fb7c4" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="bead" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#fff5d8"/>
+      <stop offset="0.72" stop-color="#d7aa62"/>
+      <stop offset="1" stop-color="#9b7238"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#16202c" flood-opacity="0.18"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f7c80"/>
+    </marker>
+    <style>
+      .bench{fill:#e9edf2;stroke:#aeb9c6;stroke-width:2}
+      .support{fill:#d2dae3;stroke:#415268;stroke-width:2.4}
+      .outline{fill:#f8fbff;stroke:#263548;stroke-width:3}
+      .thin{fill:none;stroke:#263548;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+      .tube{fill:none;stroke:#263548;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+      .tube-lite{fill:none;stroke:#6f7f91;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .flow{fill:none;stroke:#0f7c80;stroke-width:3;marker-end:url(#arrow)}
+      .label{fill:#ffffff;stroke:#9aa9b8;stroke-width:1.4}
+      .label-text{font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:700;fill:#263548}
+      .small-text{font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:700;fill:#263548}
+      .scale-text{font-family:Arial, Helvetica, sans-serif;font-size:10px;fill:#415268}
+      .leader{fill:none;stroke:#6f7f91;stroke-width:2;stroke-linecap:round}
+    </style>
+  </defs>
+
+  <path d="M48 506 H1075" stroke="#aeb9c6" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M100 536 H1015" stroke="#d2dae3" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Feed reservoir -->
+  <g filter="url(#shadow)">
+    <path d="M74 230 h96 l-10 230 h-76 z" fill="#f8fbff" stroke="#263548" stroke-width="3"/>
+    <path d="M82 352 h80 l-4 100 h-72 z" fill="url(#water)" stroke="none"/>
+    <path d="M91 205 h62 v26 h-62 z" fill="#d2dae3" stroke="#263548" stroke-width="3"/>
+    <path d="M98 185 h48 v22 h-48 z" fill="#edf3f7" stroke="#263548" stroke-width="2.5"/>
+  </g>
+
+  <!-- Pump -->
+  <g filter="url(#shadow)">
+    <rect x="220" y="334" width="120" height="86" rx="15" fill="#fff8e9" stroke="#263548" stroke-width="3"/>
+    <circle cx="280" cy="377" r="31" fill="#f6d18a" stroke="#263548" stroke-width="3"/>
+    <circle cx="280" cy="377" r="13" fill="#fffaf0" stroke="#263548" stroke-width="2"/>
+    <rect x="236" y="420" width="88" height="18" rx="4" fill="#cad4df" stroke="#415268" stroke-width="2"/>
+  </g>
+
+  <!-- Rotameter -->
+  <g filter="url(#shadow)">
+    <rect x="395" y="260" width="78" height="185" rx="18" fill="#f8fbff" stroke="#263548" stroke-width="3"/>
+    <path d="M425 282 v138" stroke="#9aa9b8" stroke-width="2"/>
+    <path d="M444 282 v138" stroke="#9aa9b8" stroke-width="2"/>
+    <path d="M417 404 h35 l-13 23 h-9 z" fill="#0f7c80" opacity="0.86" stroke="#263548" stroke-width="1.5"/>
+    <g class="scale-text">
+      <text x="452" y="304">2.5</text><text x="452" y="337">2.0</text><text x="452" y="370">1.5</text><text x="452" y="403">1.0</text>
+    </g>
+  </g>
+
+  <!-- Horizontal packed column supports -->
+  <g>
+    <rect x="576" y="394" width="18" height="96" class="support"/>
+    <rect x="830" y="394" width="18" height="96" class="support"/>
+    <rect x="548" y="486" width="74" height="12" rx="5" class="support"/>
+    <rect x="802" y="486" width="74" height="12" rx="5" class="support"/>
+    <path d="M568 318 c-25 20 -25 84 0 104" class="thin"/>
+    <path d="M856 318 c25 20 25 84 0 104" class="thin"/>
+  </g>
+
+  <!-- Packed column -->
+  <g filter="url(#shadow)">
+    <rect x="540" y="330" width="350" height="72" rx="36" fill="url(#glass)" stroke="#263548" stroke-width="3.5"/>
+    <rect x="580" y="342" width="270" height="48" rx="24" fill="#fff3d8" stroke="#c39b58" stroke-width="1.4"/>
+    <g opacity="0.95">
+      <circle cx="598" cy="357" r="8" fill="url(#bead)"/><circle cx="618" cy="377" r="9" fill="url(#bead)"/>
+      <circle cx="642" cy="355" r="8" fill="url(#bead)"/><circle cx="666" cy="377" r="9" fill="url(#bead)"/>
+      <circle cx="689" cy="356" r="8" fill="url(#bead)"/><circle cx="713" cy="378" r="9" fill="url(#bead)"/>
+      <circle cx="736" cy="356" r="8" fill="url(#bead)"/><circle cx="760" cy="377" r="9" fill="url(#bead)"/>
+      <circle cx="783" cy="356" r="8" fill="url(#bead)"/><circle cx="807" cy="377" r="9" fill="url(#bead)"/>
+      <circle cx="833" cy="357" r="8" fill="url(#bead)"/>
+    </g>
+    <rect x="526" y="356" width="18" height="20" rx="4" fill="#263548"/>
+    <rect x="886" y="356" width="18" height="20" rx="4" fill="#263548"/>
+    <circle cx="625" cy="326" r="8" fill="#263548"/>
+    <circle cx="805" cy="326" r="8" fill="#263548"/>
+  </g>
+
+  <!-- Tracer injection -->
+  <g filter="url(#shadow)">
+    <path d="M506 292 v68" class="thin"/>
+    <rect x="482" y="246" width="48" height="54" rx="8" fill="#ffffff" stroke="#263548" stroke-width="2.5"/>
+    <rect x="493" y="222" width="26" height="28" rx="4" fill="#eef4f8" stroke="#263548" stroke-width="2"/>
+    <path d="M506 300 l-14 24 h28 z" fill="#fff0d8" stroke="#263548" stroke-width="2"/>
+  </g>
+
+  <!-- Differential pressure gauge and taps -->
+  <g filter="url(#shadow)">
+    <rect x="640" y="104" width="160" height="82" rx="12" fill="#ffffff" stroke="#263548" stroke-width="3"/>
+    <circle cx="720" cy="136" r="22" fill="#eef4f8" stroke="#263548" stroke-width="2"/>
+    <path d="M720 136 l16 -11" stroke="#b86d00" stroke-width="3" stroke-linecap="round"/>
+    <text x="674" y="172" class="small-text">Differential gauge</text>
+  </g>
+  <path d="M625 326 C625 256 665 236 690 186" class="tube-lite"/>
+  <path d="M805 326 C805 256 772 236 750 186" class="tube-lite"/>
+  <text x="599" y="315" class="small-text">P1</text>
+  <text x="811" y="315" class="small-text">P2</text>
+
+  <!-- Conductivity cell and waste -->
+  <g filter="url(#shadow)">
+    <rect x="944" y="332" width="92" height="72" rx="12" fill="#edf3f7" stroke="#263548" stroke-width="3"/>
+    <path d="M966 368 h48" stroke="#0f7c80" stroke-width="8" stroke-linecap="round"/>
+    <path d="M976 344 v48 M1002 344 v48" stroke="#415268" stroke-width="3"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M1022 410 h72 l-12 70 h-48 z" fill="#f8fbff" stroke="#263548" stroke-width="3"/>
+    <path d="M1030 445 h55 l-5 30 h-45 z" fill="url(#water)" stroke="none"/>
+  </g>
+
+  <!-- Tubing -->
+  <path d="M160 380 C185 380 195 380 220 380" class="tube"/>
+  <path d="M340 380 C365 380 372 370 395 370" class="tube"/>
+  <path d="M473 370 C493 370 507 366 526 366" class="tube"/>
+  <path d="M904 366 C925 366 931 368 944 368" class="tube"/>
+  <path d="M1036 368 C1064 368 1060 408 1056 426" class="tube"/>
+  <path d="M182 364 C196 356 205 350 220 350" class="flow"/>
+  <path d="M360 350 C407 326 457 330 510 346" class="flow"/>
+  <path d="M912 338 C950 326 999 330 1040 350" class="flow"/>
+
+  <!-- Labels -->
+  <g>
+    <rect x="38" y="92" width="165" height="40" rx="6" class="label"/>
+    <text x="55" y="118" class="label-text">Feed reservoir</text>
+    <path d="M120 132 L122 220" class="leader"/>
+
+    <rect x="193" y="247" width="175" height="40" rx="6" class="label"/>
+    <text x="217" y="273" class="label-text">Bench pump</text>
+    <path d="M282 287 L280 337" class="leader"/>
+
+    <rect x="342" y="100" width="182" height="40" rx="6" class="label"/>
+    <text x="361" y="126" class="label-text">Rotameter</text>
+    <path d="M432 140 L431 260" class="leader"/>
+
+    <rect x="418" y="166" width="210" height="40" rx="6" class="label"/>
+    <text x="438" y="192" class="label-text">Tracer injection tee</text>
+    <path d="M517 206 L508 292" class="leader"/>
+
+    <rect x="502" y="430" width="186" height="40" rx="6" class="label"/>
+    <text x="524" y="456" class="label-text">Transparent column</text>
+    <path d="M596 430 L642 390" class="leader"/>
+
+    <rect x="744" y="430" width="172" height="40" rx="6" class="label"/>
+    <text x="768" y="456" class="label-text">Packed particles</text>
+    <path d="M830 430 L806 382" class="leader"/>
+
+    <rect x="594" y="32" width="252" height="40" rx="6" class="label"/>
+    <text x="612" y="58" class="label-text">Pressure taps to gauge</text>
+    <path d="M720 72 L720 104" class="leader"/>
+
+    <rect x="895" y="252" width="184" height="40" rx="6" class="label"/>
+    <text x="912" y="278" class="label-text">Conductivity cell</text>
+    <path d="M990 292 L990 332" class="leader"/>
+
+    <rect x="902" y="538" width="156" height="40" rx="6" class="label"/>
+    <text x="921" y="564" class="label-text">Waste beaker</text>
+    <path d="M1006 538 L1052 478" class="leader"/>
+  </g>
+</svg>

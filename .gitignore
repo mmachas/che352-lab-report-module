@@ -1,0 +1,14 @@
+# Publish only the website and its documentation.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/styles.css
+!/app.js
+!/data/
+!/assets/
+!/README.md
+!/CHANGELOG.md
+
+# Legacy figure from the mixing module.
+/assets/memo-stirred-tank-photo.png
