@@ -2,8 +2,13 @@
 
 ## Unreleased
 
+### Added
+
+- Added passage-level quality comparisons between the Strong and OK versions of each report type.
+
 ### Changed
 
+- Expanded both Poor examples into more realistic student submissions and kept evaluator commentary in the rubric feedback.
 - Restyled the module around the report pages, with clearer controls, section navigation, and comparison feedback.
 - Added visible passage cues and keyboard focus indicators, and gave stacked comparison panels independent scrolling.
 - Updated the print layout to show the complete reports without the interactive controls.

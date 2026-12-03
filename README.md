@@ -6,6 +6,10 @@ Select underlined text or a figure caption with a click, Enter, or Space. The co
 
 Use **Hide sidebar** in the bottom bar to give the reports more width. **Show sidebar** brings the controls back.
 
+To compare quality levels, select the same report type on both sides and set one to **Strong** and the other to **OK**. Select an underlined passage or figure caption to see a **Quality difference** note. The note also explains passages where the other example has no close match. Comparing the Strong Full Report with the Strong Memo shows **Genre difference** notes.
+
+The Poor examples use the voice of a student submission. Select underlined passages to see rubric feedback on the gaps in reasoning, support, and reproducibility.
+
 In the Strong Technical Memo, citations are numbered in first-use order and correspond to the memo's own reference list. Appendix Figure A1 in both Strong examples displays outlet conductivity through 30 seconds. The underlying traces retain their full duration.
 
 ## Publish to GitHub Pages

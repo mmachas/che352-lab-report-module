@@ -18,8 +18,9 @@ const els = {
   sectionNav: document.querySelector("#sectionNav"),
   matchStatus: document.querySelector("#matchStatus"),
   passageFeedback: document.querySelector("#passageFeedback"),
-  genreFeedback: document.querySelector("#genreFeedback"),
-  genreText: document.querySelector("#genreText"),
+  comparisonFeedback: document.querySelector("#comparisonFeedback"),
+  comparisonLabel: document.querySelector("#comparisonLabel"),
+  comparisonText: document.querySelector("#comparisonText"),
   rubricText: document.querySelector("#rubricText"),
   compareToggle: document.querySelector("#compareToggle"),
   compareControls: document.querySelector("#compareControls"),
@@ -120,6 +121,14 @@ function getGenreInsight(primaryReport, secondaryReport, primaryHas, secondaryHa
   const baseInsight = DATA.genreInsights?.[state.selectedBase];
   const bothHaveBase = hasMapBase(primaryReport, state.selectedBase) && hasMapBase(secondaryReport, state.selectedBase);
   return bothHaveBase ? baseInsight || keyInsight || "" : "";
+}
+
+function getQualityInsight() {
+  const { compare, primary, secondary, selectedKey } = state;
+  if (!compare || primary.type !== secondary.type) return "";
+  const qualities = [primary.quality, secondary.quality];
+  const strongAndOk = qualities.includes("strong") && qualities.includes("ok");
+  return strongAndOk ? DATA.qualityInsights?.[primary.type]?.[selectedKey] || "" : "";
 }
 
 function mappedClasses(map, selectionName, key, baseClass = "report-block") {
@@ -600,10 +609,12 @@ function renderFeedback() {
   els.passageFeedback.hidden = !primaryHas && !secondaryHas;
   if (els.passageFeedback.hidden) return;
   els.rubricText.textContent = getRubricForKey(useSecondary ? secondaryReport : primaryReport, state.selectedKey, state.selectedBase);
-  const genre = getGenreInsight(primaryReport, secondaryReport, primaryHas, secondaryHas);
-  els.genreText.textContent = genre;
-  els.genreFeedback.hidden = !genre;
-  panel.querySelector(".selected")?.setAttribute("aria-describedby", genre ? "genreText rubricText" : "rubricText");
+  const quality = getQualityInsight();
+  const insight = quality || getGenreInsight(primaryReport, secondaryReport, primaryHas, secondaryHas);
+  els.comparisonLabel.textContent = quality ? "Quality difference" : "Genre difference";
+  els.comparisonText.textContent = insight;
+  els.comparisonFeedback.hidden = !insight;
+  panel.querySelector(".selected")?.setAttribute("aria-describedby", insight ? "comparisonText rubricText" : "rubricText");
   els.passageFeedback.closest(".feedback-bar").scrollTop = 0;
 }
 
